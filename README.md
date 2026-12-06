@@ -29,20 +29,20 @@ The corresponding public verification key is tracked as [`cosign.pub`](cosign.pu
 
 ## Latest verified image
 
-Version **0.0.23** was built from the pinned source by the official workflow and
-published in [run 46354497785, attempt 1](https://github.com/GTAStudio/GTA-God/actions/runs/46354497785),
-after [public validation 46352831314](https://github.com/GTAStudio/GTA-God/actions/runs/46352831314).
+Version **0.0.24** was built from the pinned source by the official workflow and
+published in [run 47668946057, attempt 1](https://github.com/GTAStudio/GTA-God/actions/runs/47668946057),
+after [public validation 47666877295](https://github.com/GTAStudio/GTA-God/actions/runs/47666877295).
 The official job authenticated the Cosign v3 Sigstore bundle signature, SPDX and
 SLSA v1 evidence with the trusted public key before promoting aliases. Direct
 registry queries confirmed the digest, `linux/amd64`, the non-root `gtagate`
-user, the product/Core revision and 0.0.23 version labels, and the three
+user, the product/Core revision and 0.0.24 version labels, and the three
 Sigstore bundle referrers (signature, SLSA v1, SPDX).
 
 ```text
-docker.io/aizhihuxiao/gtagod@sha256:af563b5f4a2ab4096f23198cd597204c47e2c3a28cee6754868a6329a261dc57
+docker.io/aizhihuxiao/gtagod@sha256:a6fe5baaeae3b4344e2dac58c001a654d0cc1248e98877489c752351ba526048
 ```
 
-`v0.0.23`, `gtacore-d066612` and `latest` resolve to that digest.
+`v0.0.24`, `gtacore-326b68e` and `latest` resolve to that digest.
 `DOCKER_PUBLISH_ENABLED` was restored and read back as `false`.
 This is publication evidence, not a claim that any server was deployed.
 
