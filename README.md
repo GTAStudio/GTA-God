@@ -54,7 +54,7 @@ action v0.24.4, Syft v1.57.2, cargo-deny 0.22.1, cargo-audit 0.23.0, Trivy
 0.76.2 and cargo-auditable 0.7.8. Actions remain pinned to their full commit
 IDs, not moving version aliases.
 
-Rust-based host tooling is explicitly built with Rust 1.100.0, and the workflow
+Rust-based host tooling is explicitly built with Rust 1.100.1, and the workflow
 verifies the selected compiler instead of inheriting the runner's default.
 
 Publisher v2 separates credential-free build/validation from the conditional
@@ -65,10 +65,10 @@ monotonic release versions. The global publication concurrency group is never
 cancelled in progress.
 
 The workflow pins product source
-`17b04f103b5b97228261e4edae10d38d185090ab` and Core
-`d0666123421dda707d83ea202987c12f47efcd17` (0.0.23). All four required
+`563e6a673580675be467c5bea808b676084c774d` and Core
+`326b68e920dbd89e67ea26745b78c7706a1e81ae` (0.0.24). All four required
 private release gates passed for that exact product commit in
-[run 46349991097, attempt 1](https://github.com/GTAStudio/GTA-God-Dev/actions/runs/46349991097)
+[run 47663941545, attempt 1](https://github.com/GTAStudio/GTA-God-Dev/actions/runs/47663941545)
 before advancing these pins. Public validation, signed publication and server deployment remain
 separate milestones; the pin update alone does not publish or deploy.
 
