@@ -65,10 +65,10 @@ monotonic release versions. The global publication concurrency group is never
 cancelled in progress.
 
 The workflow pins product source
-`563e6a673580675be467c5bea808b676084c774d` and Core
-`326b68e920dbd89e67ea26745b78c7706a1e81ae` (0.0.24). All four required
+`3ac558b2ed41ea04e2828ff48b059ef09fb57102` and Core
+`a2c166b025c7485f1e7537eb89531f707ffd13dc` (0.0.25). All four required
 private release gates passed for that exact product commit in
-[run 47663941545, attempt 1](https://github.com/GTAStudio/GTA-God-Dev/actions/runs/47663941545)
+[run 49055199567, attempt 1](https://github.com/GTAStudio/GTA-God-Dev/actions/runs/49055199567)
 before advancing these pins. Public validation, signed publication and server deployment remain
 separate milestones; the pin update alone does not publish or deploy.
 
