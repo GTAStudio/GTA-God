@@ -1,6 +1,6 @@
 # Public orchestration only. Product source and build credentials remain private.
-# Release source: GTA-God-Dev 3ac558b2ed41ea04e2828ff48b059ef09fb57102
-# GTACore-Rust: a2c166b025c7485f1e7537eb89531f707ffd13dc (0.0.25)
+# Release source: GTA-God-Dev a9a73c055ea756ce6e243b3455e72d98f79e0646
+# GTACore-Rust: 810cba5c611491147799e4154fbd910f648494af (0.0.27)
 name: Validate or Publish Rust Image
 
 on:
@@ -28,8 +28,8 @@ permissions:
 env:
   DOCKER_BUILD_RECORD_UPLOAD: "false"
   RUSTUP_TOOLCHAIN: "1.100.1"
-  PRODUCT_REVISION: 3ac558b2ed41ea04e2828ff48b059ef09fb57102
-  CORE_REVISION: a2c166b025c7485f1e7537eb89531f707ffd13dc
+  PRODUCT_REVISION: a9a73c055ea756ce6e243b3455e72d98f79e0646
+  CORE_REVISION: 810cba5c611491147799e4154fbd910f648494af
 
 jobs:
   build:
