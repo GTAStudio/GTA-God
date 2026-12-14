@@ -1,5 +1,11 @@
 # GTA-God release orchestration
 
+<p align="center">
+  <a href="assets/logo.svg">
+    <img src="assets/logo.png" width="96" height="96" alt="GTAGod Logo">
+  </a>
+</p>
+
 This public repository contains release orchestration only. It does not contain the GTAGod product source, production configuration, credentials, or private build fixtures.
 
 ## Repository roles
