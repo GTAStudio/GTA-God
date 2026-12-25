@@ -35,26 +35,26 @@ The corresponding public verification key is tracked as [`cosign.pub`](cosign.pu
 
 ## Latest verified image
 
-Version **0.1.4** was built from the pinned source by the official workflow
-(public workflow commit `967eb7feb542ba712c0baeb9e8f79bd00589db77`, product
-source `8f06c230b461cfda22d0decf254a79349405beb6`, Core
-`b30a1dc79535f8d2b43b88ff8e61b3dc8af1c311`) as pure-static `static-pie`
+Version **0.1.6** was built from the pinned source by the official workflow
+(public workflow commit `be9356c8ddb7e199de89e1ff20fc96307aa7026b`, product
+source `3c45de8846c8f30ac3538944756dc63dc3a22759`, Core
+`6b3371d4e43564b9fed9391fa232b9f5d4b560f0`) as pure-static `static-pie`
 `x86_64-unknown-linux-musl` binaries on `gcr.io/distroless/static-debian13:nonroot`
 (6 OS packages, zero `libc6`, 0 High/Critical vulnerabilities) and published in
-[run 51269487034, attempt 1](https://github.com/GTAStudio/GTA-God/actions/runs/51269487034),
-after [public validation 51266536653](https://github.com/GTAStudio/GTA-God/actions/runs/51266536653)
+[run 51751694378, attempt 1](https://github.com/GTAStudio/GTA-God/actions/runs/51751694378),
+after [public validation 51749185467](https://github.com/GTAStudio/GTA-God/actions/runs/51749185467)
 and private release gates
-[run 51262070219, attempt 1](https://github.com/GTAStudio/GTA-God-Dev/actions/runs/51262070219).
+[run 51745979792, attempt 1](https://github.com/GTAStudio/GTA-God-Dev/actions/runs/51745979792).
 The official job authenticated the Cosign v3 Sigstore bundle signature, SPDX
 (334 crate identities) and SLSA v1 evidence with the trusted public key before
-promoting aliases. Direct Docker Hub registry queries confirmed `v0.1.4`,
-`gtacore-b30a1dc` and `latest` all resolve to the immutable digest:
+promoting aliases. Direct Docker Hub registry queries confirmed `v0.1.6`,
+`gtacore-6b3371d` and `latest` all resolve to the immutable digest:
 
 ```text
-docker.io/aizhihuxiao/gtagod@sha256:716af4f6a3c248a35a64fa2ca42d50c75ee0ceaeadf4bb7db03a2c1d840ddbf7
+docker.io/aizhihuxiao/gtagod@sha256:9ef1504907f988dc774084a5589e745962ed40dfd4ef56bc9853e7a192f668cb
 ```
 
-`v0.1.4`, `gtacore-b30a1dc` and `latest` resolve to that digest.
+`v0.1.6`, `gtacore-6b3371d` and `latest` resolve to that digest.
 `DOCKER_PUBLISH_ENABLED` was restored and read back as `false`.
 This is publication evidence, not a claim that any server was deployed.
 
@@ -77,10 +77,10 @@ monotonic release versions. The global publication concurrency group is never
 cancelled in progress.
 
 The workflow pins product source
-`8f06c230b461cfda22d0decf254a79349405beb6` and Core
-`b30a1dc79535f8d2b43b88ff8e61b3dc8af1c311` (0.1.4). All four required
+`3c45de8846c8f30ac3538944756dc63dc3a22759` and Core
+`6b3371d4e43564b9fed9391fa232b9f5d4b560f0` (0.1.6). All four required
 private release gates passed for that exact product commit in
-[run 51262070219, attempt 1](https://github.com/GTAStudio/GTA-God-Dev/actions/runs/51262070219)
+[run 51745979792, attempt 1](https://github.com/GTAStudio/GTA-God-Dev/actions/runs/51745979792)
 before advancing these pins. Public validation, signed publication and server deployment remain
 separate milestones; the pin update alone does not publish or deploy.
 
